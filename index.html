@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fio Reto | Barbearia fictícia, site de demonstração</title>
+  <meta name="description" content="Site de demonstração de uma barbearia fictícia, com agendamento pelo celular. Veja como pode ficar o site da sua barbearia.">
+  <meta name="theme-color" content="#FFD02E">
+  <meta property="og:title" content="Fio Reto | Site de demonstração para barbearias">
+  <meta property="og:description" content="Barbearia fictícia criada para mostrar como pode ficar o site da sua barbearia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F2B23'/%3E%3Crect y='15' width='32' height='2' fill='%23F3E9CF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Rozha+One&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <aside class="faixa" aria-label="Aviso de demonstração">
+    <p>Site de demonstração. <span class="faixa__extra">A barbearia e os dados são fictícios. Quer um igual para a sua?</span></p>
+    <a class="faixa__botao" href="#contato" data-abrir-contato>Quero um igual</a>
+  </aside>
+
+  <header class="heroi">
+    <div class="conteudo">
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__lista">
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#equipe">Equipe</a></li>
+          <li><a class="nav__link" href="#local">Endereço</a></li>
+          <li><a class="nav__link nav__link--painel" href="#plano">Painel</a></li>
+        </ul>
+        <a class="botao botao--creme nav__agendar" href="agendar.html">Agendar horário</a>
+      </nav>
+
+      <div class="marca" role="img" aria-label="Fio Reto">
+        <span class="marca__parte marca__parte--cima" aria-hidden="true">Fio Reto</span>
+        <span class="marca__parte marca__parte--baixo" aria-hidden="true">Fio Reto</span>
+      </div>
+
+      <div class="heroi__corpo">
+        <div class="heroi__texto">
+          <h1 class="heroi__titulo">Seu corte em dia, sem fila e sem espera.</h1>
+          <p class="heroi__apoio">Escolha o serviço, o barbeiro e o horário pelo celular. Quando você chegar, a cadeira está pronta.</p>
+          <a class="botao botao--creme" href="agendar.html">Agendar horário</a>
+          <p class="heroi__horario">Terça a sexta, das 9h às 20h. Sábado, das 9h às 18h.</p>
+        </div>
+        <figure class="heroi__foto">
+          <img
+            src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=800&q=70&auto=format&fit=crop"
+            srcset="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=480&q=70&auto=format&fit=crop 480w,
+                    https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=800&q=70&auto=format&fit=crop 800w,
+                    https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1200&q=70&auto=format&fit=crop 1200w"
+            sizes="(min-width: 900px) 58vw, 100vw"
+            width="1200" height="900" fetchpriority="high"
+            alt="Barbeiro aparando o cabelo de um cliente com pente e tesoura">
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="conteudo servicos">
+        <div class="cabecalho-secao servicos__cabecalho">
+          <h2 class="titulo" id="titulo-servicos">Serviços e preços</h2>
+          <span class="selo">Preços fictícios</span>
+        </div>
+        <ul class="servicos__lista">
+          <li class="servico"><a class="servico__link" href="agendar.html?servico=corte">
+            <span class="servico__nome">Corte</span><span class="servico__preco">R$ 55</span>
+            <span class="servico__info">40 minutos, com lavagem e finalização</span></a></li>
+          <li class="servico"><a class="servico__link" href="agendar.html?servico=degrade">
+            <span class="servico__nome">Degradê</span><span class="servico__preco">R$ 60</span>
+            <span class="servico__info">45 minutos, na máquina e na navalha</span></a></li>
+          <li class="servico"><a class="servico__link" href="agendar.html?servico=barba">
+            <span class="servico__nome">Barba</span><span class="servico__preco">R$ 40</span>
+            <span class="servico__info">30 minutos, com toalha quente</span></a></li>
+          <li class="servico"><a class="servico__link" href="agendar.html?servico=combo">
+            <span class="servico__nome">Corte e barba</span><span class="servico__preco">R$ 85</span>
+            <span class="servico__info">1 hora e 10 minutos</span></a></li>
+          <li class="servico"><a class="servico__link" href="agendar.html?servico=sobrancelha">
+            <span class="servico__nome">Sobrancelha</span><span class="servico__preco">R$ 20</span>
+            <span class="servico__info">10 minutos, na navalha</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao secao--verde" id="equipe" aria-labelledby="titulo-equipe">
+      <div class="conteudo">
+        <div class="cabecalho-secao">
+          <h2 class="titulo" id="titulo-equipe">Quem vai te atender</h2>
+          <span class="selo">Nomes fictícios</span>
+        </div>
+        <ul class="equipe__lista">
+          <li class="barbeiro">
+            <div class="barbeiro__foto"><img loading="lazy" width="480" height="600"
+              src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=480&q=70&auto=format&fit=crop"
+              alt="Mãos tatuadas passando a máquina na nuca de um cliente"></div>
+            <div><h3 class="barbeiro__nome">Caio Ramos</h3><p class="barbeiro__info">Degradê e máquina</p></div>
+          </li>
+          <li class="barbeiro">
+            <div class="barbeiro__foto"><img loading="lazy" width="480" height="600"
+              src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=480&q=70&auto=format&fit=crop"
+              alt="Tesoura aparando a barba de um cliente, em preto e branco"></div>
+            <div><h3 class="barbeiro__nome">Téo Martins</h3><p class="barbeiro__info">Barba e navalha</p></div>
+          </li>
+          <li class="barbeiro">
+            <div class="barbeiro__foto"><img loading="lazy" width="480" height="600"
+              src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=480&q=70&auto=format&fit=crop"
+              alt="Mãos ajustando o corte na lateral da cabeça de um cliente"></div>
+            <div><h3 class="barbeiro__nome">Rafael Lima</h3><p class="barbeiro__info">Tesoura e cortes clássicos</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="conteudo">
+        <div class="cabecalho-secao">
+          <h2 class="titulo" id="titulo-galeria">Cortes e cadeiras</h2>
+          <span class="selo">Fotos ilustrativas</span>
+        </div>
+        <div class="galeria__grade">
+          <figure class="galeria__item"><img loading="lazy" width="800" height="1000"
+            src="https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=800&q=70&auto=format&fit=crop"
+            alt="Pente e tesoura de desbaste em close no cabelo de um cliente"></figure>
+          <figure class="galeria__item"><img loading="lazy" width="800" height="500"
+            src="https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=800&q=70&auto=format&fit=crop"
+            alt="Barbeiro de chapéu finalizando um corte com as mãos"></figure>
+          <figure class="galeria__item"><img loading="lazy" width="480" height="480"
+            src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=480&q=70&auto=format&fit=crop"
+            alt="Cadeira de barbeiro preta e prateada"></figure>
+          <figure class="galeria__item"><img loading="lazy" width="480" height="480"
+            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=480&q=70&auto=format&fit=crop"
+            alt="Cliente reclinado na cadeira durante o barbear"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--verde" aria-labelledby="titulo-depoimentos">
+      <div class="conteudo">
+        <div class="cabecalho-secao">
+          <h2 class="titulo" id="titulo-depoimentos">Quem senta, volta</h2>
+          <span class="selo">Depoimentos de exemplo</span>
+        </div>
+        <div class="depoimentos__lista">
+          <figure class="depoimento">
+            <blockquote class="depoimento__texto">Marquei no ônibus, cheguei e sentei. Não fiquei nem cinco minutos esperando.</blockquote>
+            <figcaption class="depoimento__autor">Exemplo de cliente, corte e barba</figcaption>
+          </figure>
+          <figure class="depoimento">
+            <blockquote class="depoimento__texto">O degradê do Caio dura mais do que qualquer outro que já fiz.</blockquote>
+            <figcaption class="depoimento__autor">Exemplo de cliente, degradê</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--verde" id="local" aria-labelledby="titulo-local" style="padding-top:0">
+      <div class="conteudo local">
+        <figure class="local__foto"><img loading="lazy" width="1000" height="688"
+          src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1000&q=70&auto=format&fit=crop"
+          alt="Cadeiras de barbeiro de couro em frente a uma parede de tijolos"></figure>
+        <div>
+          <div class="cabecalho-secao" style="margin-bottom:0">
+            <h2 class="titulo" id="titulo-local">Onde estamos</h2>
+            <span class="selo">Endereço fictício</span>
+          </div>
+          <p class="local__endereco">Rua Fictícia, 123<br>São Paulo, SP</p>
+          <dl class="horarios">
+            <div class="horarios__linha"><dt>Terça a sexta</dt><dd>9h às 20h</dd></div>
+            <div class="horarios__linha"><dt>Sábado</dt><dd>9h às 18h</dd></div>
+            <div class="horarios__linha"><dt>Domingo e segunda</dt><dd>Fechado</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="secao contato" id="contato">
+    <div class="conteudo">
+      <div class="contato__grade">
+        <div>
+          <span class="selo selo--tinta">A Fio Reto é fictícia</span>
+          <h2 class="titulo" style="margin-top:16px">Quer um site assim para a sua barbearia?</h2>
+          <p class="contato__aviso">Este site é uma demonstração. Nome, preços, equipe, endereço e depoimentos foram inventados para mostrar como o site da sua barbearia pode ficar.</p>
+          <div class="contato__acoes">
+            <a class="botao botao--tinta" href="https://wa.me/5511915072940?text=Ol%C3%A1!%20Vi%20o%20site%20de%20demonstra%C3%A7%C3%A3o%20e%20quero%20um%20para%20a%20minha%20barbearia.">Chamar no WhatsApp</a>
+            <div class="contato__links">
+              <a class="contato__link" href="mailto:dev.gustavospereira@gmail.com?subject=Quero%20um%20site%20para%20minha%20barbearia">dev.gustavospereira@gmail.com</a>            </div>
+          </div>
+        </div>
+        <div class="plano" id="plano">
+          <span class="selo selo--tinta">Plano adicional</span>
+          <h3 class="plano__titulo">Painel do barbeiro</h3>
+          <p class="plano__texto">Horários mais cheios, serviços mais vendidos e faturamento estimado. Não faz parte do site básico: é contratado à parte.</p>
+          <a class="contato__link" href="painel.html">Ver o exemplo do painel</a>
+        </div>
+      </div>
+      <p class="creditos">Feito por Gustavo Pereira. Fotos: Unsplash.</p>
+    </div>
+  </footer>
+
+  <div class="agendar-fixo">
+    <a class="botao botao--creme" href="agendar.html">Agendar horário</a>
+  </div>
+
+  <dialog class="dialogo" id="dialogo-contato" aria-labelledby="titulo-dialogo">
+    <h2 class="dialogo__titulo" id="titulo-dialogo">Quer um site assim para a sua barbearia?</h2>
+    <p class="dialogo__texto">Este site é uma demonstração. Me chame e eu monto o da sua.</p>
+    <div class="dialogo__acoes">
+      <a class="botao botao--tinta" href="https://wa.me/5511915072940?text=Ol%C3%A1!%20Vi%20o%20site%20de%20demonstra%C3%A7%C3%A3o%20e%20quero%20um%20para%20a%20minha%20barbearia.">Chamar no WhatsApp</a>
+      <a class="contato__link" href="mailto:dev.gustavospereira@gmail.com?subject=Quero%20um%20site%20para%20minha%20barbearia">Enviar e-mail</a>    </div>
+    <form method="dialog"><button class="dialogo__fechar">Fechar</button></form>
+  </dialog>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

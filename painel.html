@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Painel do barbeiro | Plano adicional, demonstração</title>
+  <meta name="description" content="Exemplo do Painel do barbeiro, um plano adicional contratado à parte do site. Todos os números são fictícios.">
+  <meta name="theme-color" content="#FFD02E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F2B23'/%3E%3Crect y='15' width='32' height='2' fill='%23F3E9CF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Rozha+One&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/painel.css">
+</head>
+<body class="pagina-simples">
+
+  <aside class="faixa" aria-label="Aviso de plano adicional">
+    <p>Plano adicional, fora do site básico. <span class="faixa__extra">Todos os números são fictícios.</span></p>
+    <a class="faixa__botao" href="#contato" data-abrir-contato>Quero este painel</a>
+  </aside>
+
+  <header class="topo-simples">
+    <div class="conteudo topo-simples__linha">
+      <a class="marca marca--pequena" href="index.html" aria-label="Fio Reto, voltar à página inicial">
+        <span class="marca__parte marca__parte--cima" aria-hidden="true">Fio Reto</span>
+        <span class="marca__parte marca__parte--baixo" aria-hidden="true">Fio Reto</span>
+      </a>
+      <a class="topo-simples__link" href="index.html">Voltar ao site</a>
+    </div>
+  </header>
+
+  <main class="painel conteudo" id="painel">
+    <section aria-labelledby="titulo-painel">
+      <div class="painel__selos">
+        <span class="selo">Plano adicional</span>
+        <span class="selo">Dados fictícios</span>
+      </div>
+      <h1 class="painel__titulo" id="titulo-painel">Painel do barbeiro</h1>
+      <p class="painel__aviso">Este painel <strong>não faz parte do site básico</strong>. É um plano adicional, contratado à parte, e todos os números abaixo são fictícios.</p>
+      <div class="aviso-painel" id="aviso-agendamento"></div>
+    </section>
+
+    <div class="barra-filtro">
+      <fieldset class="filtro" id="filtro">
+        <legend class="filtro__legenda">Barbeiro</legend>
+        <div class="filtro__opcoes">
+          <label class="filtro__opcao"><input type="radio" name="barbeiro" value="todos" checked><span>Todos</span></label>
+          <label class="filtro__opcao"><input type="radio" name="barbeiro" value="caio"><span>Caio</span></label>
+          <label class="filtro__opcao"><input type="radio" name="barbeiro" value="teo"><span>Téo</span></label>
+          <label class="filtro__opcao"><input type="radio" name="barbeiro" value="rafael"><span>Rafael</span></label>
+        </div>
+      </fieldset>
+      <p class="filtro__periodo">Últimas 4 semanas, comparadas às 4 anteriores</p>
+    </div>
+
+    <section class="indicadores" id="indicadores" aria-label="Indicadores principais"></section>
+
+    <noscript><p>Os gráficos deste painel precisam de JavaScript ativado.</p></noscript>
+
+    <div class="painel__grade">
+      <section class="bloco" aria-labelledby="titulo-calor">
+        <h2 class="bloco__titulo" id="titulo-calor">Horários mais cheios</h2>
+        <p class="bloco__achado" id="achado-calor"></p>
+        <div class="legenda" aria-hidden="true">
+          <span>Menos</span>
+          <i style="background:var(--seq-1)"></i><i style="background:var(--seq-2)"></i><i style="background:var(--seq-3)"></i><i style="background:var(--seq-4)"></i><i style="background:var(--seq-5)"></i>
+          <span>Mais agendamentos</span>
+        </div>
+        <div class="calor" id="calor" role="group" aria-label="Agendamentos por dia e hora. Use as setas para navegar."></div>
+        <details class="dados">
+          <summary>Ver dados em tabela</summary>
+          <div id="tabela-calor"></div>
+        </details>
+      </section>
+
+      <section class="bloco" aria-labelledby="titulo-servicos">
+        <h2 class="bloco__titulo" id="titulo-servicos">Serviços mais vendidos</h2>
+        <p class="bloco__achado" id="achado-servicos"></p>
+        <div class="barras" id="barras" role="group" aria-label="Agendamentos por serviço. Use as setas para navegar."></div>
+        <details class="dados">
+          <summary>Ver dados em tabela</summary>
+          <div id="tabela-servicos"></div>
+        </details>
+      </section>
+
+      <section class="bloco" aria-labelledby="titulo-semanas">
+        <h2 class="bloco__titulo" id="titulo-semanas">Faturamento estimado</h2>
+        <p class="bloco__achado" id="achado-semanas"></p>
+        <div class="colunas" id="colunas" role="group" aria-label="Faturamento por semana. Use as setas para navegar."></div>
+        <p class="bloco__nota">Em reais, por semana. Estimativa: soma dos preços dos serviços agendados.</p>
+        <details class="dados">
+          <summary>Ver dados em tabela</summary>
+          <div id="tabela-semanas"></div>
+        </details>
+      </section>
+
+      <section class="bloco" id="proximos" aria-labelledby="titulo-proximos">
+        <h2 class="bloco__titulo" id="titulo-proximos">Próximos agendamentos</h2>
+        <ul class="proximos" id="lista-proximos"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="secao contato" id="contato">
+    <div class="conteudo">
+      <span class="selo selo--tinta">Plano adicional</span>
+      <h2 class="titulo painel__chamada">Quer ver esses números da sua barbearia?</h2>
+      <p class="contato__aviso">O painel é contratado à parte do site. Na versão real, os números vêm dos agendamentos feitos no site da sua barbearia.</p>
+      <div class="contato__acoes">
+        <a class="botao botao--tinta" href="https://wa.me/5511915072940?text=Ol%C3%A1!%20Vi%20o%20Painel%20do%20barbeiro%20de%20demonstra%C3%A7%C3%A3o%20e%20quero%20saber%20sobre%20o%20plano%20adicional.">Chamar no WhatsApp</a>
+        <div class="contato__links">
+          <a class="contato__link" href="mailto:dev.gustavospereira@gmail.com?subject=Plano%20adicional%3A%20Painel%20do%20barbeiro">dev.gustavospereira@gmail.com</a>        </div>
+      </div>
+      <p class="creditos">A Fio Reto é fictícia. Feito por Gustavo Pereira.</p>
+    </div>
+  </footer>
+
+  <div class="dica" id="dica" aria-hidden="true" hidden></div>
+
+  <dialog class="dialogo" id="dialogo-contato" aria-labelledby="titulo-dialogo">
+    <h2 class="dialogo__titulo" id="titulo-dialogo">Quer este painel na sua barbearia?</h2>
+    <p class="dialogo__texto">É um plano adicional, contratado à parte do site. Me chame e eu explico como funciona.</p>
+    <div class="dialogo__acoes">
+      <a class="botao botao--tinta" href="https://wa.me/5511915072940?text=Ol%C3%A1!%20Vi%20o%20Painel%20do%20barbeiro%20de%20demonstra%C3%A7%C3%A3o%20e%20quero%20saber%20sobre%20o%20plano%20adicional.">Chamar no WhatsApp</a>
+      <a class="contato__link" href="mailto:dev.gustavospereira@gmail.com?subject=Plano%20adicional%3A%20Painel%20do%20barbeiro">Enviar e-mail</a>    </div>
+    <form method="dialog"><button class="dialogo__fechar">Fechar</button></form>
+  </dialog>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/dados.js" defer></script>
+  <script src="js/painel.js" defer></script>
+</body>
+</html>
