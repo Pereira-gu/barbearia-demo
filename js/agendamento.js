@@ -16,7 +16,9 @@ let estado = criarEstadoInicial();
 
 function criarEstadoInicial() {
   // Quem clicou em um serviço da página inicial já começa no passo do barbeiro.
-  const idServico = new URLSearchParams(location.search).get("servico");
+  // "degrade" é o link antigo, de quando Corte e Degradê eram dois serviços.
+  const parametro = new URLSearchParams(location.search).get("servico");
+  const idServico = parametro === "degrade" ? "corte" : parametro;
   const servico = SERVICOS.some((item) => item.id === idServico) ? idServico : null;
   return { passo: servico ? 2 : 1, servico, barbeiro: null, dia: null, hora: null, indice: 0 };
 }

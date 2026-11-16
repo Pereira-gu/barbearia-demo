@@ -14,7 +14,7 @@ const SIGLAS_DIA = { 2: "Ter", 3: "Qua", 4: "Qui", 5: "Sex", 6: "Sáb" };
 const PESO_DIA = { 2: 0.6, 3: 0.62, 4: 0.68, 5: 0.85, 6: 1.15 };
 const PESO_HORA = { 9: 0.55, 10: 0.8, 11: 0.9, 12: 0.6, 13: 0.5, 14: 0.55, 15: 0.65, 16: 0.75, 17: 0.9, 18: 1, 19: 0.85 };
 const PESO_BARBEIRO = { caio: 1, teo: 0.85, rafael: 0.92 };
-const PESO_SERVICO = { corte: 38, degrade: 26, barba: 12, combo: 18, sobrancelha: 6 };
+const PESO_SERVICO = { corte: 64, barba: 12, combo: 18, sobrancelha: 6 };
 
 const moeda = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
 const numero = new Intl.NumberFormat("pt-BR");

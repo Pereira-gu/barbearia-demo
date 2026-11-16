@@ -85,6 +85,10 @@ a { color: inherit; }
 }
 
 .cabecalho-secao { display: grid; justify-items: start; gap: 12px; margin-bottom: 32px; }
+.cabecalho-secao--junto { margin-bottom: 0; }
+/* Duas seções verdes seguidas: a segunda não repete o espaço de cima */
+.secao--colada { padding-top: 0; }
+.contato__titulo { margin-top: 16px; }
 
 /* Botões */
 .botao {
@@ -146,7 +150,7 @@ a { color: inherit; }
 .heroi { background: var(--verde-900); color: var(--creme-100); overflow: clip; }
 
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: 56px; }
-.nav__lista { display: flex; gap: 20px; }
+.nav__lista { display: flex; flex-wrap: wrap; gap: 0 16px; }
 .nav__link {
   display: inline-flex;
   align-items: center;

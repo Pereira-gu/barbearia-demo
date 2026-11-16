@@ -1,8 +1,7 @@
 // Dados fictícios e funções de data usados pelo agendamento e pelo painel.
 
 const SERVICOS = [
-  { id: "corte", nome: "Corte", preco: 55, minutos: 40, info: "40 minutos, com lavagem e finalização" },
-  { id: "degrade", nome: "Degradê", preco: 60, minutos: 45, info: "45 minutos, na máquina e na navalha" },
+  { id: "corte", nome: "Corte", preco: 55, minutos: 45, info: "Degradê, social ou o estilo que você quiser. 45 minutos, com lavagem e finalização" },
   { id: "barba", nome: "Barba", preco: 40, minutos: 30, info: "30 minutos, com toalha quente" },
   { id: "combo", nome: "Corte e barba", preco: 85, minutos: 70, info: "1 hora e 10 minutos" },
   { id: "sobrancelha", nome: "Sobrancelha", preco: 20, minutos: 10, info: "10 minutos, na navalha" },
